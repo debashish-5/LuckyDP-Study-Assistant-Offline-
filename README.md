@@ -37,5 +37,3 @@ Category: Systems Architecture / Natural Language Processing / Edge Computing
 Do you require a Requirements.txt file specifying the exact versions of the LangChain and Inference libraries needed for this build?
 
 
-
-
